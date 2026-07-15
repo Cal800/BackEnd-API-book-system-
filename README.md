@@ -24,3 +24,24 @@ The interactive terminal allows you to test and send HTTP requests to the book d
 * **Live Table Preview (Bottom):** A real-time view of all the books currently stored in the database.
 
 > ⚠️ **Note:** Always double-check the **Book ID** in the Live Table Preview before running `PUT` or `DELETE` requests to ensure you are modifying the correct record.
+
+---
+
+## ⚙️ How to Run Locally
+
+To run this project on your machine, make sure you have [Node.js](https://nodejs.org/) installed, then follow these steps:
+
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/Cal800/BackEnd-API-book-system-.git](https://github.com/Cal800/BackEnd-API-book-system-.git)
+   cd BackEnd-API-book-system-
+
+2. **Install dependencies**
+   npm install
+
+3. **Start the server**
+   node server.js
+
+> ⚠️ **Note:** ensure node.js installed on your system, if you dont install it here: https://nodejs.org/en/download 
+
+
